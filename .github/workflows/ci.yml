@@ -48,7 +48,7 @@ jobs:
         # Creates .venv and puts it on PATH for every later step. The uv version comes
         # from required-version in pyproject.toml, the cache key from uv.lock.
         # Exact version: since v8, setup-uv publishes no floating major tags.
-        uses: astral-sh/setup-uv@v10.2.0
+        uses: astral-sh/setup-uv@v10.4.2
         with:
           python-version: ${{ steps.python.outputs.version }}
           activate-environment: true
